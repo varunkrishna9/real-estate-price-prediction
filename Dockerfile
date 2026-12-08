@@ -1,0 +1,8 @@
+FROM python:3.11-slim
+WORKDIR /app
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY . .
+EXPOSE 8000 8501
+CMD ["sh", "-c", "if [ ! -f artifacts/production_model.joblib ]; then python -m ml_pipeline.train; fi && uvicorn backend.app.main:app --host 0.0.0.0 --port 8000"]

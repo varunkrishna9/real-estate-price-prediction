@@ -1,0 +1,24 @@
+{
+  "selected_model": "hist_gradient_boosting",
+  "selection_metric": "lowest test MAE",
+  "models": {
+    "random_forest": {
+      "mae": 1599658.059273289,
+      "rmse": 2159173.4944326803,
+      "r2": 0.9672651154386287
+    },
+    "extra_trees": {
+      "mae": 1278950.466049382,
+      "rmse": 1702297.0684305222,
+      "r2": 0.9796527165241282
+    },
+    "hist_gradient_boosting": {
+      "mae": 1201022.9277391976,
+      "rmse": 1728739.4685852951,
+      "r2": 0.979015683496714
+    }
+  },
+  "dataset_rows": 300,
+  "test_rows": 60,
+  "trained_at_utc": "2026-12-08T06:59:19.030036+00:00"
+}

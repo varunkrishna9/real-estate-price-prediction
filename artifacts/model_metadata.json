@@ -1,0 +1,14 @@
+{
+  "model_version": "1.0.0",
+  "model_name": "hist_gradient_boosting",
+  "features": [
+    "Area",
+    "Bedrooms",
+    "Bathrooms",
+    "Age",
+    "Location",
+    "Property_Type"
+  ],
+  "target": "Price",
+  "trained_at_utc": "2026-12-08T06:59:19.030036+00:00"
+}
